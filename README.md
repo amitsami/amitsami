@@ -5,7 +5,7 @@
 - 📫 How to reach me? My email is amitsami110@gmail.com.
 -  And my social media links are provided on my profile.
 - 😄 Pronouns: He/Him.
-- ⚡ Fun fact: "Sometimes you have to chase your dream to be happy"😉
+- ⚡ Fun fact: "Sometimes you need to chase your dream to be happy"😉
 
 <!---
 amitsami/amitsami is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
