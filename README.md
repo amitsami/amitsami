@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Explainable AI-based Network Intrusion Detection and Autonomous Cybersecurity for Multi-Cloud Environments.<br><br>👯 I’m looking to collaborate on Cybersecurity, AI/ML, XAI, Cloud Security, and Open-Source Projects.<br><br>🤝 I’m looking for help with Advanced Machine Learning, Explainable AI, and Cloud Security.<br><br>🌱 I’m currently learning Machine Learning, Deep Learning, XAI, Cloud Computing & Cybersecurity.<br><br>💬 Ask me about C/C++, Python, Git/GitHub, Cybersecurity, AI/ML & Research.<br><br>⚡ Fun fact: I enjoy turning complex cybersecurity problems into practical and explainable solutions.
+🔭 I’m currently working on Explainable AI-based Network Intrusion Detection and Autonomous Cybersecurity for Multi-Cloud Environments.<br><br>🗿 I’m looking to collaborate on Cybersecurity, AI/ML, XAI, Cloud Security, and Open-Source Projects.<br><br>🤝 I’m looking for help with Advanced Machine Learning, Explainable AI, and Cloud Security.<br><br>🌱 I’m currently learning Machine Learning, Deep Learning, XAI, Cloud Computing & Cybersecurity.<br><br>💬 Ask me about C/C++, Python, Git/GitHub, Cybersecurity, AI/ML & Research.<br><br>⚡ Fun fact: I enjoy turning complex cybersecurity problems into practical and explainable solutions.
 
 
 ## 🌐 Socials:
